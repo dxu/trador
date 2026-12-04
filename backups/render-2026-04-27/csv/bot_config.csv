@@ -1,0 +1,2 @@
+id,symbol,status,enabled,last_error,last_error_at,consecutive_errors,max_consecutive_errors,created_at,updated_at
+946cdebb-c371-4326-acd5-7ae12c21df18,BTC/USDT,stopped,t,,,0,5,2026-01-14 04:47:45.057249,2026-01-14 04:47:45.057249

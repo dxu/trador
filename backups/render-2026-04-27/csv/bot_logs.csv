@@ -1,0 +1,9 @@
+id,strategy_id,level,category,message,data,regime,price,created_at
+0fd8bf7e-9f74-42ab-b342-182ea73fea59,,info,config,Bot initialized with default configuration,,,,2026-01-14 04:47:45.059233
+98f60651-7ef7-4a3b-b6b1-07acdd50c1a8,,info,config,"Created default strategies: Conservative (30%), Moderate (40%), Aggressive (30%)",,,,2026-01-14 04:47:45.07594
+a4f3943c-d522-4e15-8b49-67aa5e721c7d,,info,config,Bot loaded existing configuration,,,,2026-01-14 04:52:19.463425
+edb09064-d8f2-4f5b-88d8-3b0ef9bd44e4,,info,config,Bot loaded existing configuration,,,,2026-01-14 04:54:47.945696
+d8a52846-6b85-4fea-9b15-18d0bb4132a2,,info,config,Bot loaded existing configuration,,,,2026-01-14 04:57:34.145735
+bc98c0df-3040-4713-b101-3fa519319542,,info,config,Bot loaded existing configuration,,,,2026-01-22 05:16:52.621568
+57e6a50a-cd4f-43e9-89e0-5e4ee782e2f1,,info,config,Bot loaded existing configuration,,,,2026-03-18 17:46:37.775551
+bd168844-d98c-4819-9c24-84e7723e8de5,,info,config,Bot loaded existing configuration,,,,2026-04-09 03:28:02.09585

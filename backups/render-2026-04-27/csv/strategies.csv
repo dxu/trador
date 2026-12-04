@@ -1,0 +1,4 @@
+id,name,risk_profile,enabled,allocation_percent,dca_amount_usdt,dca_frequency_hours,max_position_usdt,min_profit_to_sell,sell_percentage,fear_threshold,extreme_fear_threshold,greed_rsi_threshold,extreme_greed_rsi_threshold,last_dca_at,created_at,updated_at
+fe407ad7-ad1a-430a-a7d3-70f0e8cd7128,🐢 Conservative,conservative,t,30,30,48,1500,20,15,-40,-60,75,88,,2026-01-14 04:47:45.063115,2026-01-14 04:47:45.063115
+3c598f15-41d3-476c-a7b4-fd07667bb03c,⚖️ Moderate,moderate,t,40,50,24,2000,10,20,-30,-50,70,85,,2026-01-14 04:47:45.06669,2026-01-14 04:47:45.06669
+a85bf2de-ccc5-4bf8-9f22-0928beffae7d,🚀 Aggressive,aggressive,t,30,75,12,1500,5,25,-20,-40,65,80,,2026-01-14 04:47:45.068844,2026-01-14 04:47:45.068844
